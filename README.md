@@ -2,7 +2,7 @@
 
 Ask people a few questions by link and see the results: ratings, choices and written answers. One small Rust program with a web dashboard and sign-in.
 
-![Survey results with bars](docs/surveys.jpg)
+![Survey results with bars](/docs/surveys.jpg)
 
 ## What it does
 
